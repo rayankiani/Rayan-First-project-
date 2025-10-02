@@ -1,0 +1,893 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+/* TOOL BAR CSS */
+
+.toolbar-container{
+    background-color: #0A1B4C;
+    font-size: 10px ;
+    height: 25px;
+
+}
+#toolbar-logos{
+    position:absolute;
+    top: 10px;
+    right: 55px;
+}
+#toolbar-mail{
+    position:absolute;
+    top: 10px;
+    right: 155px;
+     color: #D1D4E4;
+    font-size: 9px;
+}
+#toolbar-number{
+    position:absolute;
+    top: 10px;
+    left: 215px;
+    color: #D1D4E4;
+    font-size: 9px;
+}
+#toolbar-address{
+    position: relative;
+    top: 10px;
+    left: 50px;
+    color:#D1D4E4;
+    font-size: 9px;
+}
+#num , #mail{
+    color: #D1D4E4;
+    text-decoration: none;
+    transition: all 0.5s;
+    
+}
+#num:hover, #mail:hover{
+
+    color: #E93453 ;
+}
+.fa-solid {
+    color:  #E93453;
+    font-weight:100;
+}
+.fa-brands{
+    color: #D1D4E4;
+    padding-right:15px;
+    font-size: 9px;
+    transition: all 0.5s;
+}
+.fa-brands:hover{
+    color: #E93453;
+}
+
+  /* NAV-BAR CSS */
+.nav-container{
+    width: 100%;
+    height: 43px;
+    /* border: 2px solid; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+    z-index: 1000;
+
+}
+#logo{
+    /* width: 87px; */
+    /* height: 40px; */
+    font-size: 24px;
+    color: #0D1E50;
+        
+}
+.list-num>li{
+    display: inline-block;
+    font-size: 10px;
+    padding-top: 15px;
+}
+li>a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    transition: all 0.5s;
+}
+li>a:hover{
+    color: #E93453;
+}
+#search-bar>input{
+    width:80px;
+    height: 25px;
+    font-size: 10px;
+    border: none;
+    outline:none;
+}
+.fa-magnifying-glass{
+    font-size: 9px;
+    color: #0D1E50;
+}
+#search-bar>a>button{
+    width: 80px;
+    height: 25px;
+    color: white;
+    font-size: 10px;
+    background-color: #F84E77;
+    cursor: pointer;
+    border: none;
+    transition: all 0.5s;
+}
+#search-bar>a>button:hover{
+    background-color: white;
+    color: #F84E77;
+    border: 1px solid  #E93453 ;
+}
+
+/* SECTION */
+
+.main-section{
+    width: 100%;
+    height: 400px;
+    background-image: url("./picture.webp");
+    background-size: contain;
+    /* background-position: center; */
+    background-repeat: no-repeat;
+}
+#section-text{
+    color: white;
+    padding: 50px;
+}
+#section-text>p{
+    font-size: 12px;
+    padding: 10px;
+}
+#section-text>a>button{
+    padding: 7px;
+    font-size: 10px;
+    position: relative;
+    left: 10px;
+    top: 10px;
+    color: #e2d9c6;
+    background-color: transparent;
+    border: 1px solid  #fff3d660;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+#section-text>a>button:hover{
+    background-color:#E93453;
+    border: 1px solid #E93453 ;
+}
+
+#circle{
+    width: 120px;
+    height: 120px;
+    position: relative;
+    left: 600px;
+    top: -220px;
+    /* display: flex; */
+    background-image: url(./circle.svg);
+    animation: rotate 7s infinite linear;
+}
+@keyframes rotate {
+    0%{ transform:rotate(0deg);}
+    100%{transform:rotate(360deg);}
+}
+#play{
+    transform: translate(-40%, -40%);
+    width: 0;
+    height: 0;
+    border-radius: 1px;
+    border-left: 17px solid white ;
+    border-top: 13px solid transparent;
+    border-bottom: 13px solid transparent;
+    z-index: 101;
+    position: absolute;
+    left: 660px;
+    top: 235px;
+    cursor: pointer;
+}
+
+/* MAIN SECTION EXPERIENCE LEVEL */
+
+
+#head-div{
+    /* padding: 35px; */
+    padding-left: 25px;
+    padding-bottom: 20px;
+}
+#head-div h5{
+    font-size: 10px;
+    padding-bottom: 10px;
+    color: #F84E77;
+    font-weight: normal;
+}
+#head-div h2{
+    color: #0D1E50;
+    font-size: 27px;
+}
+#head-div button{
+    position: relative;
+    right: -610px;
+    top: -30px;
+    width: 110px;
+    height: 30px;
+    border: 1.5px solid #F84E77;
+    background-color: white;
+    color:#F84E77;
+    cursor: pointer;
+    font-size: 11px;
+    transition: all 0.5s;
+}
+#head-div button:hover{
+    color: white;
+    background-color: #F84E77;
+}
+
+/* HERO SECTION COMPLETED */
+/* MAIN SECTION STARTED FIRST SECTION BOXES */
+/* FIRST BOX STARTED */
+
+.boxes-main-div{
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+}
+.box-divs1{
+    width: 170px;
+    height: 190px;
+    /* border: 1px solid; */
+    border-top: 1px solid #E7E9EF;
+    border-right: 1px solid #E7E9EF ;
+    padding: 20px;
+}
+#svg-1{
+    width: 100%;
+    height: 60px;
+    padding-top: 10px;
+    /* border: 2px solid; */
+    transition: all 0.5s;
+}
+ #svg-1:hover{
+    transform: translateY(-5px);
+} 
+#svg-1 img{
+    width:30px ;
+    height:30px ;
+}
+.box-divs1 h3{
+    font-size: 13px;
+    color: #0D1E60;
+    padding-top: 10px;
+}
+.box-divs1>a>i{
+    border: 1px solid rgba(128, 128, 128, 0.508);
+    border-radius: 50%;
+    margin-top: 30px;
+    color:rgba(0, 0, 0, 0.599);
+    font-size: 13px;
+    width: 25px;
+    height:25px;
+    text-align: center;
+    padding-top: 6px;
+    transition: all 0.5s;
+}
+.box-divs1>a>i:hover{
+    background-color: #F84E77;
+    color: white;
+}
+
+/* SECOND BOX STARTED */
+
+.box-divs2{
+    width: 170px;
+    height: 190px;
+    /* border: 1px solid; */
+    padding: 20px;
+    border-top: 1px solid #E7E9EF;
+    border-right: 1px solid #E7E9EF ;
+}
+#svg-2{
+    width: 100%;
+    height: 60px;
+    padding-top: 10px;
+    /* border: 2px solid; */
+    transition: all 0.5s;
+}
+ #svg-2:hover{
+    transform: translateY(-5px);
+} 
+#svg-2 img{
+    width:30px ;
+    height:30px ;
+}
+.box-divs2 h3{
+    font-size: 13px;
+    color: #0D1E60;
+    padding-top: 10px;
+}
+.box-divs2>a>i{
+    border: 1px solid rgba(128, 128, 128, 0.508);
+    border-radius: 50%;
+    margin-top: 30px;
+    color:rgba(0, 0, 0, 0.599);
+    font-size: 13px;
+    width: 25px;
+    height:25px;
+    text-align: center;
+    padding-top: 6px;
+    transition: all 0.5s;
+}
+.box-divs2>a>i:hover{
+    background-color: #F84E77;
+    color: white;
+}
+
+/* THIRD BOX STARTED */
+
+.box-divs3{
+    width: 170px;
+    height: 190px;
+    /* border: 1px solid; */
+    padding: 20px;
+    border-top: 1px solid #E7E9EF;
+    border-right: 1px solid #E7E9EF ;
+}
+#svg-3{
+    width: 100%;
+    height: 60px;
+    padding-top: 10px;
+    /* border: 2px solid; */
+    transition: all 0.5s;
+}
+ #svg-3:hover{
+    transform: translateY(-5px);
+} 
+#svg-3 img{
+    width:30px ;
+    height:30px ;
+}
+.box-divs3 h3{
+    font-size: 13px;
+    color: #0D1E60;
+    padding-top: 10px;
+}
+.box-divs3>a>i{
+    border: 1px solid rgba(128, 128, 128, 0.508);
+    border-radius: 50%;
+    margin-top: 30px;
+    color:rgba(0, 0, 0, 0.599);
+    font-size: 13px;
+    width: 25px;
+    height:25px;
+    text-align: center;
+    padding-top: 6px;
+    transition: all 0.5s;
+}
+.box-divs3>a>i:hover{
+    background-color: #F84E77;
+    color: white;
+}
+
+/* FOURTH BOX STARTED */
+
+.box-divs4{
+    width: 170px;
+    height: 190px;
+    /* border: 1px solid; */
+    padding: 20px;
+    border-top: 1px solid #E7E9EF;
+
+}
+#svg-4{
+    width: 100%;
+    height: 60px;
+    padding-top: 10px;
+    /* border: 2px solid; */
+    transition: all 0.5s;
+}
+ #svg-4:hover{
+    transform: translateY(-5px);
+} 
+#svg-4 img{
+    width:30px ;
+    height:30px ;
+}
+.box-divs4 h3{
+    font-size: 13px;
+    color: #0D1E60;
+    padding-top: 10px;
+}
+.box-divs4>a>i{
+    border: 1px solid rgba(128, 128, 128, 0.508);
+    border-radius: 50%;
+    margin-top: 30px;
+    color:rgba(0, 0, 0, 0.599);
+    font-size: 13px;
+    width: 25px;
+    height:25px;
+    text-align: center;
+    padding-top: 6px;
+    transition: all 0.5s;
+}
+.box-divs4>a>i:hover{
+    background-color: #F84E77;
+    color: white;
+}
+
+/* COMPANY ABOUT SECTION STARTED */
+
+.company-about{
+    padding: 60px;
+    /* border: 2px solid; */
+    height: 530px;
+}
+#company-pic>img{
+    width:280px ;
+    height:400px ;
+    position: relative;
+    left: 30px;
+}
+#company-experience-box{
+    border: 2px solid  #F84E77 ;
+    width: 130px;
+    height: 130px;
+    /* padding: 25px;; */
+    text-align: center;
+    background-color: #F84E77;
+    color: white;
+    position: relative;
+    top: -190px;
+    left: -40px;
+}
+#company-experience-box h3{
+    font-size: 35px;
+    margin-top: 33px;
+    font-weight: lighter;
+}
+#company-experience-box p{
+    font-size: 10px;
+}
+
+.company-2nd-main-div{
+    /* border: 2px solid; */
+    width: 300px;
+    height: 350px;
+    position: relative;
+    top: -500px;
+    left:370px
+}
+#text-div h5{
+    color:#F84E77;
+    font-size: 10px;
+    margin-top: 35px;
+    font-weight: normal;
+}
+#text-div h2{
+    margin-top: 15px;
+    color: #0D1E50;
+    font-weight: bolder;
+}
+#text-div p{
+    margin-top: 15px;
+    font-size: 15px;
+    color: #0D1E50;
+    font-weight: normal;
+}
+#inner-2nd-div{
+    /* border: 2px solid; */
+    width: 130px;
+    margin-top:35px;
+    font-size: 10px;
+    line-height: 20px;
+    color:#000000b5;
+}
+#inner-2nd-div span{
+    color: #11ABA0;
+    font-size: 25px;
+    font-weight: bold;
+}
+#text-3rd-inner{
+    /* border: 2px solid; */
+    width: 130px;
+    margin-top:35px;
+    font-size: 10px;
+    line-height: 20px;
+    color:#000000b5;
+    position: relative;
+    left: 170px;
+    top: -105px;
+}
+#text-3rd-inner span{
+     color: #11ABA0;
+    font-size: 25px;
+    font-weight: bold;
+}
+.company-2nd-main-div a button{
+    width:120px ;
+    height:30px ;
+    font-size: 9px;
+    background-color:#F84E77 ;
+    color: white;
+    border: 1px solid #F84E77 ;
+    cursor: pointer;
+    transition: all 0.5s;
+    position:relative;
+    top: -80px;
+}
+.company-2nd-main-div a button:hover{
+    background-color: white;
+    border: 1.5px solid #F84E77 ;
+    color: #F84E77;
+}
+
+/* MODERN CASE STUDIES AREA STARTED */
+
+.modern-study-section{
+    border: 2px solid;
+    height: 600px;
+    background-color: #040D2A;
+}
+#head-modern-study{
+    /* border: 2px solid; */
+    margin: 50px;
+    height: 60px;
+}
+#head-modern-study h5{
+    font-size: 10px;
+    font-weight: normal;
+    color: #F84E77;
+}
+#head-modern-study h2{
+    margin-top: 10px;
+    color: white;
+}
+#head-modern-study a button{
+    position:relative;
+    right: -560px;
+    top: -25px;
+    border: 1.5px solid #F84E77;
+    color: #F84E77;
+    height: 25px;
+    width: 100px;
+    font-size: 10px;
+    background-color:transparent; 
+    transition: all 0.5s;
+}
+#head-modern-study a button:hover{
+    color: white;
+    background-color: #F84E77;
+    border: 1.5px solid #F84E77; ;
+}
+.cards-main-div{
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+}
+.card {
+    width: 245px;
+    height: 10px; 
+    border: 1px solid;
+    border-radius: none;
+    /* display: inline-block; */
+    /* position: relative; */
+    
+}
+/* .card::after{
+  height: 366px;
+  content:" ";
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 30, 80, 0.649); red overlay 
+  color: white;
+  transition: all 0.5s;
+}
+*/
+
+.card p{
+    color: rgb(255, 255, 255);
+    font-size: 10px;
+    position: relative;
+    top: -100px;
+    left: 20px; 
+}
+.card .card-text1{
+    position:relative;
+    top: -80px;
+}
+
+/* AWARD WINNING SECTION */
+
+.award-section{
+    background-color: #EFF1F5;
+    height: 700px;
+    padding: 70px;
+}
+.award-section h5{
+    font-size: 10px;
+    text-align: center;
+    color: #F84E77;
+}
+.award-section h2{
+    text-align: center;
+    color:#0D1E50;
+    font-weight: bold;
+    font-size: 25px;
+}
+.award-buttons-sec{
+    text-align: center;
+    margin-top: 20px;
+}
+#indiv{
+    background-color:#F84E77;
+    font-size: 12px;
+    color: white;
+    width: 80px;
+    height: 30px;
+    border: 1px solid #F84E77 ;
+}
+#busi{
+    width:130px;
+    height:30px;
+    font-size: 10px;
+    color: #0D1E50;
+    font-weight: bold;
+    background-color: white;
+    border: 1px solid white;
+    transition: all 0.3s;
+}
+#busi:hover{
+    color: white;
+    background-color: #F84E77;
+}
+#finan{
+    width:130px;
+    height:30px;
+    font-size: 10px;
+    color: #0D1E50;
+    font-weight: bold;
+    background-color: white;
+    border: 1px solid white;
+    transition: all 0.3s;
+}
+#finan:hover{
+    color: white;
+    background-color: #F84E77;
+}
+.first-award-box{
+    /* border: 2px solid; */
+    width: 290px;
+    height:400px ;
+    font-size: 10px;
+    position: relative;
+    left: 30px;
+    top:20px;
+    background-color: white;
+    padding: 30px;
+}
+.first-award-box h4{
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 65px;
+    color:  #0D1E50;
+}
+.first-award-box p{
+    font-size: 9px;
+    color: #636063;
+    line-height: 17px;
+}
+#award-ul{
+    position: relative;
+    left: -35px;
+}
+
+#award-ul li{
+    list-style-type: none;
+    font-size: 8px;
+    line-height: 15px;
+    color:  #0D1E50;
+    
+}
+#award-ul li .material-icons{
+    font-size: 8px;
+    color: #4b96a0;
+    border: 1px solid  #CFEEEC ;
+    border-radius: 50%;
+    background-color: #CFEEEC;
+    padding: -3px;
+    margin: 5px;
+    font-weight: bold;
+}
+.awardbox-img-sec{
+    width: 290px;
+    height:400px;
+    /* border: 1px solid; */
+    position:relative;
+    top: -380px;
+    left: 320px;
+    background-image: url("./cards folder/tab1.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+/* THE MANAGEMENT SECTION STARTED */
+
+.management-section{
+    height: 100px;
+    padding: 40px;
+}
+#manage-header h5{
+    font-size: 10px;
+    text-align: center;
+    color: #F84E77;
+    margin-top:15px ;
+}
+#manage-header h2{
+    text-align: center;
+    font-size:22px;
+    font-weight:800;
+    color: #0D1E50 ;
+}
+.management-members{
+    /* border: 2px solid; */
+    height: 370px;
+    padding-top: 20px;
+    display: flex;
+    justify-content:center;
+    flex-wrap: wrap;
+
+}
+#member-1{
+    /* border: 2px solid; */
+    width: 210px;
+    height: 325px;
+    margin-right: 20px;
+    background-image: url("./cards folder/1\ \(1\).webp");
+    background-size: cover;
+    font-weight: bold;
+}
+#member-1 p{
+    text-align: center;
+    color: white;
+    font-size: 13px;
+    margin-top: 265px;
+}
+#member-2{
+     /* border: 2px solid; */
+    width: 210px;
+    height: 325px;
+    margin-right: 20px;
+    background-image: url("./cards folder/2\ \(1\).webp");
+    background-size: cover;
+    background-position: center;
+    font-weight: bold;
+}
+#member-2 p{
+    text-align: center;
+    color: white;
+    font-size: 13px;
+    margin-top: 265px;
+}
+#member-3{
+    /* border: 2px solid; */
+    width: 210px;
+    height: 325px;
+    background-image: url("./cards folder/3\ \(1\).webp");
+    background-size: cover;
+    background-position: center;
+    font-weight: bold;
+}
+#member-3 p{
+    text-align: center;
+    color: white;
+    font-size: 13px;
+    margin-top: 265px;
+}
+
+/* FAQS SECTION */
+
+.faq-main-div{
+    height: 500px;
+    /* border: 2px solid; */
+    position: relative;
+    top: 420px;
+}
+#faq-inner-div{
+    text-align: center;
+}
+#faq-inner-div h5{
+    font-size: 11px;
+    color: #F84E77;
+}
+#faq-inner-div h2{
+    font-weight: bold;
+    color: #0A1B4C;
+    font-size: 25px;
+}
+
+.accordion{
+    width: 400px;
+    height: 300px;
+    position: relative;
+    left: 270px;
+    top: 20px;
+    font-size: 15px;
+}
+.accordion-item{
+    /* height: 150px; */
+}
+.accordion-header{
+    font-size: 11px;
+    /* border: 2px solid; */
+    /* width: 200px; */
+    /* height: 50px; */
+}
+.accordion-header button{
+    font-size: 10px;
+    font-weight: bold;
+    color: #0A1B4C;
+    transition: all 0.5s;
+}
+.accordion-header button:hover{
+    color: #F84E77;
+}
+.accordion-body{
+    font-size: 10px;
+}
+.list-group{
+    width: 150px;
+    height: 150px;
+    position: relative;
+    top: -267px;
+    left: 90px;
+    /* border: 1px solid; */
+    /* border-radius: 1px; */
+    background-color: #ced0d7;
+}
+.list-group button{
+    font-size: 10px;
+}
+
+/* SMALL PAR OF THIS WEBSITE THE LOGOS PORTION */
+
+.logo-portion{
+    position: relative;
+    top: 370px;
+    /* border: 2px solid; */
+    height: 150px;
+    background-color: #F0F1F5;
+}
+.portion-div1{
+    position: relative;
+    left: 70px;
+    top: 40px;
+}
+.portion-div1 h2{
+    font-size: 20px;
+    font-weight: bold;
+    color: #0A1B4C;
+}
+.portion-div1 p{
+    font-size: 10px;
+    color: #7E9094;
+}
+.portion-div2{
+    width: 350px;
+    height: 100px;
+    /* border: 2px solid; */
+    position: relative;
+    left: 350px;
+    top: -40px;
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.portion-div2 img{
+    width: 90px;
+    height: 20px;
+    /* border: 2px solid; */
+}
