@@ -817,9 +817,7 @@ li>a:hover{
     top: 20px;
     font-size: 15px;
 }
-.accordion-item{
-    /* height: 150px; */
-}
+
 .accordion-header{
     font-size: 11px;
     /* border: 2px solid; */
@@ -890,4 +888,316 @@ li>a:hover{
     width: 90px;
     height: 20px;
     /* border: 2px solid; */
+}
+
+/* TESTIMONIALS SECTION */
+
+.testimonial-section{
+    position: relative;
+    top: 420px;
+    height: 400px;
+}
+.testimonial-header h5{
+    text-align: center;
+    font-size: 12px;
+    color: #F84E77;
+}
+.testimonial-header h2{
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    color: #0A1B4C;
+}
+.main-testimonial-cards-div{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+.card1{
+    width: 220px;
+    font-size: 10px;
+    border: 1px solid rgb(216, 212, 212);
+    padding: 15px;
+    transition: all 0.3s;
+}
+.card1:hover{
+    box-shadow: 10px 10px 10px 10px rgb(244, 243, 243) ;
+}
+#card1-pic{
+    /* border: 1px solid; */
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: 30px;
+    background-image: url("./cards folder/2\ \(1\).webp");
+    background-size: cover;
+    /* background-position: center; */
+}
+.card2{
+    width: 220px;
+    font-size: 10px;
+    border: 1px solid  rgb(216, 212, 212);
+    padding: 15px;
+    transition: all 0.3s;
+}
+.card2:hover{
+    box-shadow: 10px 10px 10px 10px rgb(244, 243, 243) ;
+}
+#card2-pic{
+    /* border: 1px solid; */
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: 30px;
+    background-image: url("./cards folder/3\ \(1\).webp");
+    background-size: cover;
+    /* background-position: center; */
+}
+.card3{
+    width: 220px;
+    font-size: 10px;
+    border: 1px solid rgb(216, 212, 212);
+    padding: 15px;
+    transition: all 0.3s;
+}
+.card3:hover{
+    box-shadow: 10px 10px 10px 10px rgb(244, 243, 243) ;
+}
+#card3-pic{
+    /* border: 1px solid; */
+    border-radius: 50px;
+    width: 30px;
+    height: 30px;
+    position: relative;
+    top: 30px;
+    background-image: url("./cards folder/1\ \(1\).webp");
+    background-size: cover;
+}
+
+/* GREEN BAR */
+
+.green-bar{
+    position: relative;
+    top: 450px;
+    /* border: 2px solid; */
+    height: 200px;
+    padding: 20px;
+    background-image: url("./cards folder/cta-bg1.png");
+    background-size: cover;
+    background-position: center;
+}
+.green-inner-div{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+.green-inner-div h2{
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+}
+.green-inner-div a button{
+    background-color: white;
+    font-size: 9px;
+    height: 35px;
+    width:125px;
+    color: #0A1B4C;
+    border: 1px solid white;
+    margin-top: 15px;
+    transition: all 0.5s;
+}
+.green-inner-div a button:hover{
+    background-color: #F84E77;
+    color: white;
+    border: 1px solid #F84E77 ;
+}
+
+/* LAST FOOTER */
+
+.footer-main-sec{
+    border: 2px solid;
+    position: relative;
+    top: 450px;
+    height: 375px;
+    background-color: #040E2A;
+    padding: 50px;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    
+}
+.column-1 h4{
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.column-1 #para-1{
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+}
+.column-1 input{
+    height: 35px;
+    /* border: none; */
+    outline: none;
+    margin-bottom: 15px;
+}
+.column-1 input::placeholder{
+    font-size: 9px;
+    word-spacing: 2px;
+    padding-left: 10px;
+}
+.column-1 a button{
+    font-size: 10px;
+    height: 30px;
+    width: 70px;
+    background-color: #F84E77;
+    color: white;
+    border: none;
+    margin-bottom:10px ;
+    transition: all 0.5s;
+}
+.column-1 a button:hover{
+    background-color: #E93453;
+}
+.column-1 #para-2{
+    font-size: 10px;
+    color: #DEE0E4;
+}
+
+.column-2{
+    position: relative;
+    top: -220px;
+    left: 270px;
+    /* border: 2px solid; */
+    width: 80px;
+}
+.column-2 h6{
+    margin-bottom: 20px;
+    color: white;
+}
+.column-2 ul a li{
+    list-style-type: none;
+    position: relative;
+    left: -30px;
+    font-size: 9px;
+    line-height: 25px;
+    width: 70px;  
+    color: #DEE0E4;
+    transition: all 0.5s;
+}
+.column-2 ul a li:hover{
+    color: #F84E77;
+}
+.column-2 ul a{
+    text-decoration: none;
+    color: black;
+}
+
+.column-3  a li{
+    list-style-type: none;
+    position: relative;
+    top: -400px;
+    left: 370px;
+    font-size: 9px;
+    line-height: 23px; 
+    /* border: 1px solid; */
+    width: 50px;
+    color: #DEE0E4;
+    transition: all 0.5s;
+}
+.column-3 ul a li:hover{
+    color: #F84E77;
+}
+.column-3 ul a{
+    text-decoration: none;
+    color: black;
+
+}
+
+.column-4{
+    /* border: 2px solid; */
+    width: 160px;
+    position: relative;
+    top: -560px;
+    left: 530px;
+}
+.column-4 h6{
+    color: white;
+    margin-bottom: 15px;
+}
+.column-4 a{
+    font-size: 10px;
+    text-decoration: none;
+    color: #DEE0E4;
+    transition: all 0.5s;
+}
+.column-4 a:hover{
+    color: #F84E77;
+}
+.column-4 p{
+    color:#DEE0E4 ;
+    font-size: 10px;
+    margin-top: 15px;
+    position: relative;
+    left: 20px;
+    top: -32px;
+}
+hr{
+    position: relative;
+    top: -460px;
+    color: white;
+    
+}
+#copyright{
+    font-size: 9px;
+    position: relative;
+    top: -450px;
+    left: 220px;
+    color: white;
+}
+#footer-fonts{
+    /* border: 2px solid; */
+    width: 150px;
+    position: relative;
+    left: 520px;
+    top: -630px;
+    display: flex;
+    justify-content: space-evenly;
+}
+#footer-fonts div{
+    height:25px ;
+    width:25px ;
+    border: 2px solid rgb(51, 51, 51);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+#footer-fonts div:hover{
+    color:white;
+    background-color: #F84E77;
+    border: 2px solid #F84E77 ;
+}
+#footer-fonts .fa-facebook-f{
+    position: relative;
+    top: -3px;
+    left: 5px;
+}
+#footer-fonts .fa-twitter{
+     position: relative;
+    top: -3px;
+    left: 4px;
+}
+#footer-fonts .fa-linkedin-in{
+    position: relative;
+    top: -3px;
+    left: 4px;
+}
+#footer-fonts .fa-vimeo-v{
+    position: relative;
+    top: -3px;
+    left: 3px;
+    
 }
