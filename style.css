@@ -1199,5 +1199,425 @@ hr{
     position: relative;
     top: -3px;
     left: 3px;
-    
+
+}
+
+/* Mobile Responsiveness */
+
+/* For tablets and smaller screens (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Toolbar adjustments */
+    .toolbar-container {
+        height: auto;
+        padding: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+    #toolbar-address, #toolbar-number, #toolbar-mail, #toolbar-logos {
+        position: static;
+        margin: 5px;
+    }
+    #toolbar-logos {
+        right: auto;
+    }
+
+    /* Navigation bar */
+    .nav-container {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+    }
+    #logo {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    .list-num {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 10px;
+    }
+    .list-num li {
+        margin: 0 10px;
+    }
+    #search-bar {
+        display: flex;
+        align-items: center;
+    }
+    #search-bar input {
+        width: 120px;
+    }
+    #search-bar button {
+        width: 80px;
+    }
+
+    /* Main section */
+    .main-section {
+        height: auto;
+        padding: 50px 20px;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+    #section-text {
+        padding: 20px;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+    }
+    #section-text h1 {
+        font-size: 24px;
+    }
+    #circle {
+        display: none; /* Hide on mobile for simplicity */
+    }
+    #play {
+        display: none; /* Hide on mobile for simplicity */
+    }
+
+    /* Service boxes */
+    .boxes-main-div {
+        flex-direction: column;
+        align-items: center;
+    }
+    .box-divs1, .box-divs2, .box-divs3, .box-divs4 {
+        width: 90%;
+        margin-bottom: 20px;
+        border: 1px solid #E7E9EF;
+        text-align: center;
+    }
+
+    /* Company about section */
+    .company-about {
+        padding: 20px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    #company-pic img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+    #company-experience-box {
+        position: static;
+        margin: 20px 0;
+    }
+    .company-2nd-main-div {
+        position: static;
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+    #text-3rd-inner {
+        position: static;
+        margin-top: 20px;
+        left: auto;
+        top: auto;
+    }
+
+    /* Modern case studies */
+    .modern-study-section {
+        height: auto;
+        padding: 20px;
+    }
+    #head-modern-study {
+        text-align: center;
+    }
+    #head-modern-study button {
+        position: static;
+        margin-top: 10px;
+    }
+    .cards-main-div {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90%;
+        margin-bottom: 20px;
+        height: auto;
+        padding: 20px;
+        background-color: rgba(255, 255, 255, 0.9);
+        border-radius: 10px;
+    }
+
+    /* Award section */
+    .award-section {
+        padding: 20px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .first-award-box {
+        width: 100%;
+        max-width: 320px;
+        margin-bottom: 20px;
+        position: static;
+        left: auto;
+        top: auto;
+    }
+    .awardbox-img-sec {
+        position: static;
+        width: 100%;
+        max-width: 320px;
+        height: 250px;
+        margin-bottom: 20px;
+    }
+
+    /* Management section */
+    .management-section {
+        padding: 20px;
+        height: auto;
+    }
+    .management-members {
+        flex-direction: column;
+        align-items: center;
+    }
+    #member-1, #member-2, #member-3 {
+        width: 90%;
+        margin-bottom: 20px;
+        height: auto;
+    }
+
+    /* FAQ section */
+    .faq-main-div {
+        top: 0;
+        padding: 20px;
+        height: auto;
+    }
+    .accordion {
+        width: 100%;
+        position: static;
+        margin-bottom: 20px;
+    }
+    .list-group {
+        width: 100%;
+        position: static;
+        top: auto;
+        left: auto;
+    }
+
+    /* Logos portion */
+    .logo-portion {
+        top: 0;
+        padding: 20px;
+        height: auto;
+        text-align: center;
+    }
+    .portion-div1 {
+        position: static;
+        margin-bottom: 20px;
+    }
+    .portion-div2 {
+        position: static;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .portion-div2 img {
+        margin: 10px;
+        max-width: 80px;
+    }
+
+    /* Testimonials */
+    .testimonial-section {
+        top: 0;
+        padding: 20px;
+        height: auto;
+    }
+    .main-testimonial-cards-div {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card1, .card2, .card3 {
+        width: 100%;
+        max-width: 320px;
+        margin-bottom: 20px;
+    }
+
+    /* Green bar */
+    .green-bar {
+        top: 0;
+        padding: 20px;
+        height: auto;
+    }
+    .green-inner-div {
+        flex-direction: column;
+        text-align: center;
+    }
+    .green-inner-div h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    /* Footer */
+    .footer-main-sec {
+        top: 0;
+        padding: 20px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .column-1, .column-2, .column-3, .column-4 {
+        position: static;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .column-2 ul a li, .column-3 a li {
+        position: static;
+        left: auto;
+    }
+    hr {
+        position: static;
+        margin: 20px 0;
+    }
+    #copyright {
+        position: static;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    #footer-fonts {
+        position: static;
+        justify-content: center;
+    }
+}
+
+/* For mobile phones (max-width: 480px) */
+@media (max-width: 480px) {
+    /* Further adjustments for very small screens */
+    .toolbar-container {
+        font-size: 8px;
+        padding: 5px;
+    }
+    #toolbar-address, #toolbar-number, #toolbar-mail {
+        font-size: 8px;
+    }
+    .nav-container {
+        padding: 5px;
+    }
+    #logo {
+        font-size: 16px;
+    }
+    .list-num li a {
+        font-size: 8px;
+    }
+    #search-bar input, #search-bar button {
+        font-size: 8px;
+        width: 50px;
+        height: 18px;
+    }
+
+    .main-section {
+        padding: 20px 10px;
+    }
+    #section-text h1 {
+        font-size: 18px;
+    }
+    #section-text p {
+        font-size: 9px;
+    }
+    #section-text button {
+        font-size: 7px;
+        padding: 3px;
+    }
+
+    .box-divs1, .box-divs2, .box-divs3, .box-divs4 {
+        width: 95%;
+        padding: 8px;
+    }
+    .box-divs1 h3, .box-divs2 h3, .box-divs3 h3, .box-divs4 h3 {
+        font-size: 11px;
+    }
+
+    .company-about {
+        padding: 10px;
+    }
+    #company-pic img {
+        width: 100%;
+        max-width: 250px;
+    }
+    .company-2nd-main-div {
+        padding: 10px;
+    }
+    #text-div h2 {
+        font-size: 16px;
+    }
+
+    .modern-study-section {
+        padding: 10px;
+    }
+    #head-modern-study h2 {
+        font-size: 18px;
+    }
+
+    .award-section {
+        padding: 10px;
+    }
+    .award-section h2 {
+        font-size: 18px;
+    }
+    .first-award-box {
+        padding: 10px;
+    }
+
+    .management-section {
+        padding: 10px;
+    }
+    #manage-header h2 {
+        font-size: 16px;
+    }
+
+    .faq-main-div {
+        padding: 10px;
+    }
+    #faq-inner-div h2 {
+        font-size: 18px;
+    }
+
+    .logo-portion {
+        padding: 10px;
+    }
+    .portion-div1 h2 {
+        font-size: 14px;
+    }
+
+    .testimonial-section {
+        padding: 10px;
+    }
+    .testimonial-header h2 {
+        font-size: 18px;
+    }
+
+    .green-bar {
+        padding: 10px;
+    }
+    .green-inner-div h2 {
+        font-size: 16px;
+    }
+    .green-inner-div button {
+        font-size: 7px;
+        width: 80px;
+        height: 25px;
+    }
+
+    .footer-main-sec {
+        padding: 10px;
+    }
+    .column-1 h4 {
+        font-size: 14px;
+    }
+    .column-1 input {
+        width: 100%;
+    }
+    #footer-fonts div {
+        width: 18px;
+        height: 18px;
+    }
 }
